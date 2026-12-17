@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INTENT.</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="lockScreen">
+      <h1>INTENT<span>.</span></h1>
+      <input type="password" id="password" placeholder="Password" />
+      <button id="unlockBtn">UNLOCK</button>
+      <p id="lockMessage"></p>
+    </main>
+
+    <main id="app" hidden>
+      <h1>INTENT<span>.</span></h1>
+
+      <div id="goals">
+        <input class="goal" placeholder="Goal 1" />
+        <input class="goal" placeholder="Goal 2" />
+        <input class="goal" placeholder="Goal 3" />
+        <input class="goal" placeholder="Goal 4" />
+        <input class="goal" placeholder="Goal 5" />
+        <input class="goal" placeholder="Goal 6" />
+        <input class="goal" placeholder="Goal 7" />
+        <input class="goal" placeholder="Goal 8" />
+        <input class="goal" placeholder="Goal 9" />
+        <input class="goal" placeholder="Goal 10" />
+      </div>
+
+      <button id="saveBtn">SAVE TODAY'S GOALS</button>
+      <p id="saveMessage"></p>
+
+      <div id="dateSection">
+        <input type="date" id="viewDate" />
+        <button id="viewBtn">VIEW GOALS</button>
+        <p id="viewMessage"></p>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
