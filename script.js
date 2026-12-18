@@ -1,5 +1,5 @@
-const SUPABASE_URL = "https://vdsicwzcjxztehamcksw.supabase.co";
-const SUPABASE_KEY = "sb_publishable_oCGszKg2JBH3X2TXdRAagg_WHpGYe59";
+const SUPABASE_URL = "https://uyiypgbgdkguzgwornha.supabase.co";
+const SUPABASE_KEY = "sb_publishable_PSqT3Bsr9MBLHcxP8ZkjNQ_qc_78Nyb";
 const PASSWORD = "lockinamonthrn";
 
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
