@@ -17,27 +17,65 @@
     <main id="app" hidden>
       <h1>INTENT<span>.</span></h1>
 
-      <div id="goals">
-        <input class="goal" placeholder="Goal 1" />
-        <input class="goal" placeholder="Goal 2" />
-        <input class="goal" placeholder="Goal 3" />
-        <input class="goal" placeholder="Goal 4" />
-        <input class="goal" placeholder="Goal 5" />
-        <input class="goal" placeholder="Goal 6" />
-        <input class="goal" placeholder="Goal 7" />
-        <input class="goal" placeholder="Goal 8" />
-        <input class="goal" placeholder="Goal 9" />
-        <input class="goal" placeholder="Goal 10" />
-      </div>
+      <section id="goalsSection">
+        <div id="goals">
+          <input class="goal" placeholder="Goal 1" />
+          <input class="goal" placeholder="Goal 2" />
+          <input class="goal" placeholder="Goal 3" />
+          <input class="goal" placeholder="Goal 4" />
+          <input class="goal" placeholder="Goal 5" />
+          <input class="goal" placeholder="Goal 6" />
+          <input class="goal" placeholder="Goal 7" />
+          <input class="goal" placeholder="Goal 8" />
+          <input class="goal" placeholder="Goal 9" />
+          <input class="goal" placeholder="Goal 10" />
+        </div>
 
-      <button id="saveBtn">SAVE TODAY'S GOALS</button>
-      <p id="saveMessage"></p>
+        <button id="saveBtn">SAVE TODAY'S GOALS</button>
+        <p id="saveMessage"></p>
 
-      <div id="dateSection">
-        <input type="date" id="viewDate" />
-        <button id="viewBtn">VIEW GOALS</button>
-        <p id="viewMessage"></p>
-      </div>
+        <div id="dateSection">
+          <input type="date" id="viewDate" />
+          <button id="viewBtn">VIEW GOALS</button>
+          <p id="viewMessage"></p>
+        </div>
+      </section>
+
+      <section id="measurementSection">
+        <h2>WEIGHT &amp; WAIST</h2>
+
+        <div id="measurementInputs">
+          <input
+            type="number"
+            id="weight"
+            placeholder="Weight (kg)"
+            step="0.1"
+            min="0"
+          />
+          <input
+            type="number"
+            id="waist"
+            placeholder="Waist (cm)"
+            step="0.1"
+            min="0"
+          />
+        </div>
+
+        <button id="saveMeasurementsBtn">SAVE MEASUREMENTS</button>
+        <p id="measurementMessage"></p>
+
+        <div id="latestMeasurements">
+          <h3>LATEST MEASUREMENTS</h3>
+          <p id="latestWeight">Weight: --</p>
+          <p id="latestWaist">Waist: --</p>
+          <p id="latestDate"></p>
+        </div>
+
+        <div id="weeklyHistory">
+          <h3>WEEKLY HISTORY</h3>
+          <div id="weeklyEntries"></div>
+        </div>
+      </section>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
